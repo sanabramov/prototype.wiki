@@ -6,10 +6,11 @@ Customer controller api
 **Customer address**
 
 _1. Find Customer Addresses_
-   * Method - GET
+
+   * Method | GET
    * URL - http://localhost:9001/epamcustomer/v1/customers/{userId}/address/ 
    * Body - Empty
-   * Response body
+   * Response Body
 ```json[  
     {  
         "firstName":"Roman",
@@ -28,5 +29,6 @@ _1. Find Customer Addresses_
     }
 ]
 ```
+   * HTTP Status Code - 201
 
 _2. Todo _
