@@ -1,0 +1,31 @@
+Customer controller api
+
+**Customer**
+ - todo
+ 
+**Customer address**
+
+_1. Find Customer Addresses_
+   * Method - GET
+   * URL - http://localhost:9001/epamcustomer/v1/customers/{userId}/address/ 
+   * Body - Empty
+   * Response body
+[  
+    {  
+        "firstName":"Roman",
+        "address1":"Kudrashova",
+        "address2":"TODO",
+        "phone":"09978965425",
+        "town":"Kyiv",
+        "postalCode":"01001",
+        "region":null,
+        "country":"Ukraine",
+        "billingAddress":false,
+        "deliveryAddress":true,
+        "lastName":"Kovalenko",
+        "primaryDeliveryAddress":false,
+        "primaryBillingAddress":false
+    }
+]
+
+_2. Todo _
