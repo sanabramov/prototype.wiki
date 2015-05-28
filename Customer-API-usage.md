@@ -7,7 +7,7 @@ Customer controller api
 
 _1. Find Customer Addresses_
 
-   * Method | GET
+   * Method - GET
    * URL - [http://localhost:9001/epamcustomer/v1/customers/{userId}/address](http://localhost:9001/epamcustomer/v1/customers/{userId}/address)
    * Body -  empty
    * Response Body
