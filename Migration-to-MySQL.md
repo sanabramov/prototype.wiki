@@ -33,7 +33,7 @@ Change to MySQL described [here](https://wiki.hybris.com/display/release5/MySQL)
     mysql.allow.fractional.seconds=true
     ```
 1. [Download connector file](https://github.com/sanabramov/prototype/blob/master/utils/mysql/mysql-connector-java-5.1.35-bin.jar?raw=true) and put it to `${HYBRIS_BIN_DIR}/platform/lib/dbdriver`.
-1. Restart hybris and make initialize via `HAC` web page or ant initialize.
+1. Restart hybris and make initialize via [HAC](http://localhost:9001/login.jsp) web page or ant initializer or import [database dump](https://github.com/sanabramov/prototype/blob/master/utils/mysql/hybris_dump_mysql_5.5.42.zip?raw=true)
 
 **Note:** there is trouble with initialize on Begin synchronizing Content Catalog [apparel-uk] step  
 in log cyclic error like  
