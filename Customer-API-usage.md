@@ -10,7 +10,7 @@ _1. Find Customer Addresses_
    * URL - http://localhost:9001/epamcustomer/v1/customers/{userId}/address/ 
    * Body - Empty
    * Response body
-[  
+```json[  
     {  
         "firstName":"Roman",
         "address1":"Kudrashova",
@@ -27,5 +27,6 @@ _1. Find Customer Addresses_
         "primaryBillingAddress":false
     }
 ]
+```
 
 _2. Todo _
