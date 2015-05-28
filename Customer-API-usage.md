@@ -31,4 +31,6 @@ _1. Find Customer Addresses_
 ```
    * HTTP Status Code - 201
 
-_2. Todo _
+_2. Create customer address_
+
+_3. Update customer address_
