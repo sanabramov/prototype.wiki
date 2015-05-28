@@ -9,7 +9,7 @@ _1. Find Customer Addresses_
 
    * Method | GET
    * URL - http://localhost:9001/epamcustomer/v1/customers/{userId}/address/ 
-   * Body - Empty
+   * Body -  empty
    * Response Body
 ```json[  
     {  
