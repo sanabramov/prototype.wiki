@@ -2,6 +2,8 @@ Customer controller api
 
 **Customer**
 
+[Customer REST API Postman collection](https://github.com/sanabramov/prototype/blob/master/utils/jmeter/Customer_REST_API.json.postman_collection)
+
 _1. Find Customer_
 
    * Method - GET
