@@ -1,7 +1,55 @@
 Customer controller api
 
 **Customer**
- - todo
+
+_1. Find Customer_
+
+   * Method - GET
+   * URL - [http://localhost:9001/epamcustomer/v1/customers/{customerId}](http://localhost:9001/epamcustomer/v1/customers/{userId})
+   * Body -  empty
+   * Response Body
+```json  
+{
+  "uid": "some_email@epam.com",
+  "name": "Irina Vasilyeva",
+  "firstName": "Irina",
+  "email": "some_email@epam.com",
+  "active": true,
+  "createdDt": "06/02/2015 13:12:41",
+  "lastName": "Vasilyeva"
+}
+```
+   * HTTP Status Code - 200
+
+_2. Create Customer_
+
+   * Method - POST
+   * URL - [http://localhost:9001/epamcustomer/v1/customers](http://localhost:9001/epamcustomer/v1/customers)
+   * Body 
+```json  
+{  
+    "firstName":"Irina",
+    "lastName":"Vasilyeva",
+    "email":"some_email@epam.com"
+}
+```
+   * HTTP Status Code - 200
+
+_3. Update Customer_
+
+   * Method - PUT
+   * URL - [http://localhost:9001/epamcustomer/v1/customers](http://localhost:9001/epamcustomer/v1/customers)
+   * Body 
+```json  
+{  
+    "uid":"some_email@epam.com",
+    "firstName":"Irina",
+    "lastName":"Vasilyeva",
+    "email":"some_email@epam.com",
+    "active": false
+}
+```
+   * HTTP Status Code - 200
  
 **Customer address**
 
