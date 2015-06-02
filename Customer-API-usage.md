@@ -11,7 +11,7 @@ _1. Find Customer Addresses_
    * URL - [http://localhost:9001/epamcustomer/v1/customers/{userId}/address](http://localhost:9001/epamcustomer/v1/customers/{userId}/address)
    * Body -  empty
    * Response Body
-```json[  
+```json  
     {  
         "firstName":"Roman",
         "address1":"Kudrashova",
@@ -27,7 +27,6 @@ _1. Find Customer Addresses_
         "primaryDeliveryAddress":false,
         "primaryBillingAddress":false
     }
-]
 ```
    * HTTP Status Code - 201
 
