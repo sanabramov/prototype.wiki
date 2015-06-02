@@ -13,6 +13,7 @@ _1. Find Customer Addresses_
    * Response Body
 ```json  
     {  
+        "pk": 8796191358999,
         "firstName":"Roman",
         "address1":"Kudrashova",
         "address2":"TODO",
@@ -58,6 +59,7 @@ _3. Update customer address_
    * Body
 ```json  
     {  
+        "pk": 8796191358999,
         "firstName":"Roman",
         "address1":"Kudrashova",
         "address2":"TODO",
