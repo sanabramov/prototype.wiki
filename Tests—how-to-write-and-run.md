@@ -19,6 +19,7 @@ So if you write simple unit test (without DB or hybris environment usage) — ju
 If you write integration test, then:
 * Add MySQL driver to the classpath of the extension where your test class is located.
 * Annotate your test class with the `@UnitTest` annotation and follow the [instruction](https://wiki.hybris.com/display/release4/Testing+in+the+hybris+Multichannel+Suite#TestinginthehybrisMultichannelSuite-ExecutingTests) (includes the steps of the `JUnit tenant` initialization).
+* Consider to extend the `ServiceLayerTransactionalTest.class` (see details [here](https://wiki.hybris.com/display/release4/Testing+in+the+hybris+Multichannel+Suite#TestinginthehybrisMultichannelSuite-PreferredMechanism)).
 
 
 ## Executing Tests
