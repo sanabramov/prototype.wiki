@@ -7,6 +7,7 @@ Hybris Commerce Suite 5.5.1 contains the following libraries useful for writing 
 * `junit-4.12.jar`
 * `mockito-core-1.9.5.jar`
 * `spring-test-4.1.4.RELEASE.jar`
+* `easymock-3.1.jar`
 
 
 ## Types of hybris tests
