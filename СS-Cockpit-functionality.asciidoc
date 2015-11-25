@@ -1,43 +1,53 @@
+hybris wiki reference: https://wiki.hybris.com/display/release5/Customer+Service+Module
+
 Context consists of three things: current user, current order and current ticket. CS manager has ability to search among all of these. So when a ticket was selected  current user and order are filled automatically. There is an option to clear all of context data: 'End call'. 
 
-User selection 
- * new user
- * new user with search for anonymously filled card and order creation
- * user search by name, postcode
+Cscockpit module is unusable without initial customizations.
 
-Current user information
- * personal and system information with in-place editing.
- * all user's orders
- * saved credit cards
- * all user tickets
- * stored user addresses
+===== User selection 
 
-Order search
- * current user order list
- * order No search
- * global user name search among orders
+* new user
+* new user with search for anonymously filled card and order creation
+* user search by name, postcode
 
-Order data and manipulations
- * new order creation
- * cancel 
- * pratial cancel
- * refund
- * order recreation
+===== Current user information
+
+* personal and system information with in-place editing.
+* all user's orders
+* saved credit cards
+* all user tickets
+* stored user addresses
+
+===== Order search
+
+* current user order list
+* order No search
+* global user name search among orders
+
+===== Order data and manipulations
+
+* new order creation
+* cancel 
+* pratial cancel
+* refund
+* order recreation
+
+* fraud information and score
+* ticket list
+* consignments/paymants/returns
+
+===== Subscription manipulations
+
+* cancelling
  
- * fraud information and score
- * ticket list
- * consignments/paymants/returns
+===== Ticket actions and information
 
-Subscription manipulations
- * cancelling
- 
-Ticket actions and information
- * assignment on agent/group
- * unassignment
- * ticket closing
- * notes/details addition
- * Contanct user via email + attachment 
- * full ticket history
+* assignment on agent/group
+* unassignment
+* ticket closing
+* notes/details addition
+* Contanct user via email + attachment 
+* full ticket history
 
  
  
