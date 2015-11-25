@@ -1,0 +1,43 @@
+Context consists of three things: current user, current order and current ticket. CS manager has ability to search among all of these. So when a ticket was selected  current user and order are filled automatically. There is an option to clear all of context data: 'End call'. 
+
+User selection 
+ * new user
+ * new user with search for anonymously filled card and order creation
+ * user search by name, postcode
+
+Current user information
+ * personal and system information with in-place editing.
+ * all user's orders
+ * saved credit cards
+ * all user tickets
+ * stored user addresses
+
+Order search
+ * current user order list
+ * order No search
+ * global user name search among orders
+
+Order data and manipulations
+ * new order creation
+ * cancel 
+ * pratial cancel
+ * refund
+ * order recreation
+ 
+ * fraud information and score
+ * ticket list
+ * consignments/paymants/returns
+
+Subscription manipulations
+ * cancelling
+ 
+Ticket actions and information
+ * assignment on agent/group
+ * unassignment
+ * ticket closing
+ * notes/details addition
+ * Contanct user via email + attachment 
+ * full ticket history
+
+ 
+ 
