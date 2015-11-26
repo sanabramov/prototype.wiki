@@ -1,0 +1,1 @@
+To obtain license download hybrislicence.jar from https://download.hybris.com/licence/ and put to YOURPATH/config/license.
