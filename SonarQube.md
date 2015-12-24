@@ -19,4 +19,6 @@ There are several steps to adjust SonarQube:
 `sonar.junit.reportsPath=junit-report`
 `sonar.jacoco.reportPath=jacoco.exec`
 7. From `PROJECT_ROOT` you can start scanner with `sonar_runner` command manually, by cron, as Jenkins task, etc. By default SonarQube is available on `http://localhost:9000`, so that after scan you can see metrics of project by this link.
-8. For test coverage metric you should use [JaCoCo Ant tasks](http://eclemma.org/jacoco/trunk/doc/ant.html#coverage). TODO: investigate proper using with Hybris platform in order to complex structure.
+8. For test coverage metric you should use [JaCoCo Ant tasks](http://eclemma.org/jacoco/trunk/doc/ant.html#coverage). 
+
+*TODO*: investigate JaCoCo proper using with Hybris platform in order to complex structure of the last.
