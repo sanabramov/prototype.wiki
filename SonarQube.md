@@ -10,23 +10,14 @@ There are several steps to adjust SonarQube:
 6. In `PROJECT_ROOT` create `sonar-project.properties` file with such kind of content:
 
 `
-sonar.projectKey=prototype
-
-sonar.projectName=prototype
-
-sonar.projectVersion=1.0
-
-sonar.sources=epamcore\\src,epamcore\\web,epamcscockpit\\src,epamcscockpit\\web,epamcustomer\\src,epamcustomer\\web,epamorder\\src,epamorder\\web,epamticket\\src,epamticket\\web
-
-sonar.tests=epamcore\\testsrc,epamcscockpit\\testsrc,epamcustomer\\testsrc,epamorder\\testsrc,epamticket\\testsrc
-
-sonar.java.binaries=epamcore\\classes,epamcscockpit\\classes,epamcustomer\\classes,epamorder\\classes,epamticket\\classes
-
-sonar.language=java
-
-sonar.sourceEncoding=UTF-8
-
-sonar.junit.reportsPath=junit-report
-
-sonar.jacoco.reportPath=jacoco.exec
+sonar.projectKey=prototype\n
+sonar.projectName=prototype\n
+sonar.projectVersion=1.0\n
+sonar.sources=epamcore\\src,epamcore\\web,epamcscockpit\\src,epamcscockpit\\web,epamcustomer\\src,epamcustomer\\web,epamorder\\src,epamorder\\web,epamticket\\src,epamticket\\web\n
+sonar.tests=epamcore\\testsrc,epamcscockpit\\testsrc,epamcustomer\\testsrc,epamorder\\testsrc,epamticket\\testsrc\n
+sonar.java.binaries=epamcore\\classes,epamcscockpit\\classes,epamcustomer\\classes,epamorder\\classes,epamticket\\classes\n
+sonar.language=java\n
+sonar.sourceEncoding=UTF-8\n
+sonar.junit.reportsPath=junit-report\n
+sonar.jacoco.reportPath=jacoco.exec\n
 `
