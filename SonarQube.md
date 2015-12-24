@@ -9,9 +9,9 @@ There are several steps to adjust SonarQube:
 5. Specify environment variable `SONAR_RUNNER_HOME`, so that you can start scanner from any place in your system, especially from the root of your project, `PROJECT_ROOT` in next steps.
 6. In `PROJECT_ROOT` create `sonar-project.properties` file with such kind of content:
 
-`sonar.projectKey=prototype`
+* `sonar.projectKey=prototype`
 
-`sonar.projectName=prototype`
+* `sonar.projectName=prototype`
 
 `sonar.projectVersion=1.0`
 
