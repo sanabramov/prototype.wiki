@@ -20,3 +20,5 @@ There are several steps to adjust SonarQube:
 * `sonar.junit.reportsPath=junit-report`
 * `sonar.jacoco.reportPath=jacoco.exec`
 
+7. You can start scanner manually, by cron, as Jenkins task, etc. By default SonarQube is available on `http://localhost:9000`, so that after scan you can see metrics of project by this link.
+
