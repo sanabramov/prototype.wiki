@@ -22,3 +22,7 @@ There are several steps to adjust SonarQube:
 8. For test coverage metric you should use [JaCoCo Ant tasks](http://eclemma.org/jacoco/trunk/doc/ant.html#coverage). 
 
 **TODO**: investigate JaCoCo proper using with Hybris platform in order to complex structure of the last.
+
+Useful links:
+http://www.sonarqube.org/measure-coverage-by-integration-tests-with-sonar-updated/
+
